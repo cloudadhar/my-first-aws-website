@@ -34,12 +34,7 @@ Hands-on workshop by [CloudAdhar](https://www.youtube.com/@cloudadhar) with the 
 | HTTP (port 80) | Allow, from **Anywhere** (tick "Allow HTTP traffic from the internet") |
 
 4. Open **Advanced details** and scroll down to **User data**.
-5. Copy everything in [`user-data.sh`](user-data.sh), paste it in, and change `Your Name` to your own name:
-
-   ```bash
-   STUDENT_NAME="Your Name"
-   ```
-
+5. Copy everything in [`user-data.sh`](user-data.sh) and paste it in. You do not need to change anything.
 6. Choose **Launch instance**.
 
 ## Part 2: Open your website
@@ -52,7 +47,7 @@ Hands-on workshop by [CloudAdhar](https://www.youtube.com/@cloudadhar) with the 
    http://YOUR-PUBLIC-IP
    ```
 
-You should see your name and your server's details. Share the link with a friend!
+You should see **AWS Cloud pe aapka swagat hai**. Share the link with a friend!
 
 ## Part 3: Change your website
 
@@ -63,7 +58,7 @@ You should see your name and your server's details. Share the link with a friend
    sudo nano /var/www/html/index.html
    ```
 
-3. Find **About me** and write your own text. Press `Ctrl+O`, `Enter` to save and `Ctrl+X` to exit.
+3. Find the line that starts with `<h1>` and write your own message, such as your name. Press `Ctrl+O`, `Enter` to save and `Ctrl+X` to exit.
 4. Refresh your browser.
 
 To change the colour, edit `--main` at the top of `/var/www/html/style.css`.
@@ -78,7 +73,6 @@ To change the colour, edit `--main` at the top of `/var/www/html/style.css`.
 | Page works for others but not for you | Your Wi-Fi may be blocking it. Try a mobile hotspot |
 | EC2 Instance Connect fails | Check that SSH, port 22, is allowed from Anywhere |
 | Page says the website could not be downloaded | Check `REPO_URL`, then launch a new instance |
-| You forgot to change your name | Run `sudo nano /var/www/html/server-info.json` and edit it |
 
 To see what the setup script did, connect to the server and run:
 
