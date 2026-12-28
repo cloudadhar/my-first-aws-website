@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My first website on AWS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="event">Your First Day on AWS</p>
+      <!-- Your name comes from STUDENT_NAME in user-data.sh -->
+      <h1><span id="name">Your Name</span> is live on AWS</h1>
+      <p class="intro">This page is served by a Linux server that I launched myself on Amazon EC2.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="plate" aria-labelledby="server-title">
+      <h2 id="server-title">My server</h2>
+      <p id="status">Reading server details…</p>
+      <dl>
+        <div><dt>Address</dt><dd id="address">–</dd></div>
+        <div><dt>Instance ID</dt><dd id="instanceId">–</dd></div>
+        <div><dt>Instance type</dt><dd id="instanceType">–</dd></div>
+        <div><dt>Region</dt><dd id="region">–</dd></div>
+        <div><dt>Availability Zone</dt><dd id="zone">–</dd></div>
+        <div><dt>Website ready at</dt><dd id="readyAt">–</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>How this page reached you</h2>
+      <ol>
+        <li><strong>Your browser</strong> asked for a page at my server's public IP address.</li>
+        <li><strong>The security group</strong> checked its rules and allowed HTTP on port 80.</li>
+        <li><strong>The EC2 instance</strong> received the request.</li>
+        <li><strong>Apache</strong>, the web server, sent back this HTML file.</li>
+      </ol>
+    </section>
+
+    <!-- TRY IT: add your own section here -->
+    <section>
+      <h2>About me</h2>
+      <p>I am learning cloud computing, and this is the first website I have hosted on AWS.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Built at the hands-on AWS workshop, Indira College of Engineering &amp; Management, Pune, with CloudAdhar and the AWS Student Builder Group. 29 December 2026.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
