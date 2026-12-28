@@ -1,10 +1,10 @@
 /* TRY IT: change --main to any colour, then refresh the page */
 :root {
-  --main: #04535a;
-  --accent: #f0cf72;
-  --text: #17292b;
-  --muted: #526669;
-  --page: #eef5f5;
+  --main: #232f3e;
+  --accent: #ff9900;
+  --text: #16191f;
+  --muted: #545b64;
+  --page: #f2f3f3;
 }
 * { box-sizing: border-box; }
 body {
@@ -26,6 +26,7 @@ h1 {
   text-wrap: balance;
 }
 #name { color: var(--accent); }
+.welcome { margin: 0 0 .75rem; font-size: clamp(1.5rem, 4vw, 2.25rem); font-weight: 600; line-height: 1.25; }
 .intro { margin: 0; max-width: 36rem; font-size: 1.2rem; }
 
 h2 { margin: 0 0 .75rem; font-size: 1.5rem; line-height: 1.25; }
@@ -34,8 +35,9 @@ section { margin-bottom: 3rem; }
   margin-top: -4.5rem;
   padding: 2rem;
   background: #fff;
-  border-radius: 10px;
-  box-shadow: 0 10px 30px rgb(4 83 90 / .16);
+  border-top: 5px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgb(35 47 62 / .16);
 }
 .plate h2 { margin-bottom: .25rem; }
 #status { margin: 0 0 1.5rem; color: var(--muted); }
@@ -47,6 +49,6 @@ dd.plain { font-family: inherit; }
 
 ol { margin: 0; padding-left: 1.5rem; max-width: 42rem; }
 li { padding: .3rem 0 .3rem .4rem; }
-li::marker { color: var(--main); font-weight: 700; }
-footer { padding: 1.5rem 0 3rem; border-top: 1px solid #c6d8d9; color: var(--muted); font-size: .9375rem; }
+li::marker { color: #b35000; font-weight: 700; }
+footer { padding: 1.5rem 0 3rem; border-top: 1px solid #d5dbdb; color: var(--muted); font-size: .9375rem; }
 footer p { margin: 0; max-width: 42rem; }

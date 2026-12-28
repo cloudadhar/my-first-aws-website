@@ -9,7 +9,7 @@ fetch("server-info.json", { cache: "no-store" })
   })
   .then((info) => {
     show("name", info.name);
-    document.title = `${info.name} is live on AWS`;
+    document.title = `${info.name}: my first server on AWS`;
     show("address", location.hostname);
     for (const key of ["instanceId", "instanceType", "region", "zone"]) show(key, info[key]);
     show("readyAt", new Date(info.readyAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }));
