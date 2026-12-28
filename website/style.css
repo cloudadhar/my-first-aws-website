@@ -43,6 +43,7 @@ section { margin-bottom: 3rem; }
 dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem 2rem; margin: 0; }
 dt { color: var(--muted); font-size: .9375rem; }
 dd { margin: 0; font: 600 1.0625rem/1.5 ui-monospace, Consolas, Menlo, monospace; overflow-wrap: anywhere; }
+dd.plain { font-family: inherit; }
 
 ol { margin: 0; padding-left: 1.5rem; max-width: 42rem; }
 li { padding: .3rem 0 .3rem .4rem; }

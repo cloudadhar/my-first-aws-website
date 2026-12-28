@@ -13,6 +13,9 @@ fetch("server-info.json", { cache: "no-store" })
     show("address", location.hostname);
     for (const key of ["instanceId", "instanceType", "region", "zone"]) show(key, info[key]);
     show("readyAt", new Date(info.readyAt).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }));
+    for (const key of ["eventName", "eventTopic", "eventSpeaker", "eventDate", "eventVenue", "eventHost"]) {
+      if (info[key]) show(key, info[key]);
+    }
     show("status", "Running");
     document.getElementById("status").className = "ok";
   })
